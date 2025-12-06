@@ -1,0 +1,109 @@
+/* ======== COLOR VARIABLES ======== */
+:root {
+    --bg-dark: #0f1624;
+    --bg-light: #1a2332;
+    --primary: #2d72ff;
+    --text-light: #dbe2ef;
+}
+
+/* GENERAL */
+body {
+    background: var(--bg-dark);
+    color: var(--text-light);
+}
+
+/* NAVBAR */
+.navbar {
+    background: var(--bg-light) !important;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: var(--text-light) !important;
+    margin-left: 15px;
+}
+
+.custom-toggler {
+    border: none;
+}
+
+.custom-toggler .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: var(--bg-dark);
+    color: var(--text-light);
+    padding-top: 80px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+/* ABOUT */
+.profile-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* SKILLS */
+.skill-tag {
+    background: rgba(45, 114, 255, 0.15);
+    border: 1px solid #2d72ff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: #2d72ff;
+}
+
+
+/* PROJECTS */
+.project-card {
+    background: var(--bg-light) !important;
+    border: none;
+    transition: 0.3s;
+    color: var(--text-light); /* makes all text inside readable */
+}
+
+.project-card .card-title {
+    color: var(--text-light);
+}
+
+.project-card .card-text {
+    color: var(--text-light);
+}
+
+
+.project-card:hover {
+    transform: scale(1.03);
+}
+
+/* CONTACT */
+form label {
+    color: var(--text-light);
+}
+
+/* FOOTER */
+footer {
+    background: #0c111b;
+}
+
+/* SKILLS */
+#skills {
+    background: #1a2332 !important;
+}
+
+/* CONTACT */
+#contact {
+    background: #1a2332 !important;
+}
+
+
+
+
